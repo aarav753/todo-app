@@ -1,0 +1,66 @@
+body {
+   background-image:url("images/todo.jpg") ;
+    /* background: linear-gradient(to right, #74ebd5, #acb6e5); */
+}
+div {
+     background-color: rgba(255,255,255,0.9);
+    border-radius: 12px;
+    padding: 20px;
+text-align: center;
+width:90%;
+margin: auto;
+margin-top:70px;
+}
+h1{
+    text-decoration: underline;
+    color: rgb(231, 17, 203);
+}
+input{
+    font-size: larger;
+
+}
+.add{
+    font-size: larger;
+    margin-left: 10px;
+    border-radius: 20px;
+    background-color:white;
+    transition: transform 0.3s ease  ;
+}
+.list{
+  padding: 10px;
+    height: 20px;;
+    font-weight: 450;
+    font-size: larger;
+  margin: auto;
+  margin-bottom: 10px;
+  text-align: left;
+   border:2px black solid;
+   box-shadow: 2px 2px 10px rgb(16, 58, 247);
+   display: flex;
+   justify-content: space-between;
+   background-color: antiquewhite;
+}
+.delete{
+    font-size: 15px;
+    margin-left: 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    background-color: rgb(228, 129, 129);
+transition: transform 0.3s ease  ;
+}
+div{
+    box-shadow: 2px 2px 10px rgb(16, 58, 247);
+}
+.add:hover{
+    background-color: black;
+    color: white;
+    transform:scale(1.1) ;
+
+}
+.delete:hover{
+        transform:scale(1.3) ;
+
+}
+.finish{
+    text-decoration: line-through;
+}
